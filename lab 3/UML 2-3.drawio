@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница 1" id="0">
+    <mxGraphModel dx="1414" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" parent="1" style="rounded=0;verticalAlign=top;align=left;spacing=8;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Use Case Diagram [ Система заказа товара ]" vertex="1">
+          <mxGeometry height="720" width="900" x="10" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="seller" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Продавец" vertex="1">
+          <mxGeometry height="100" width="65" x="100" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="buyer" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Покупатель" vertex="1">
+          <mxGeometry height="100" width="65" x="780" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="special" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Продавец компьютеров" vertex="1">
+          <mxGeometry height="100" width="65" x="100" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="invoice" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Выписать&#xa;счет-фактуру" vertex="1">
+          <mxGeometry height="90" width="240" x="350" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="order" parent="1" style="ellipse;fontStyle=2;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Оформить заказ" vertex="1">
+          <mxGeometry height="70" width="240" x="350" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="computer" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Оформить заказ&#xa;компьютера" vertex="1">
+          <mxGeometry height="90" width="240" x="350" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="seller" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;endArrow=none" target="order" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="buyer" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;endArrow=none" target="order" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="order" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;dashed=1;endArrow=open;endFill=0" target="invoice" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="computer" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;endArrow=block;endFill=0" target="order" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;endArrow=block;endFill=0;exitX=0.136;exitY=0.736;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="132.4500000000001" y="560.0000000000001" as="sourcePoint" />
+            <mxPoint x="132.55" y="420.08" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

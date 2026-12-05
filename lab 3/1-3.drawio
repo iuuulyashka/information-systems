@@ -1,0 +1,179 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="bpmn" name="BPMN Интернет-магазин">
+    <mxGraphModel dx="2438" dy="1340" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="1050" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" value="Получение заказа от клиента">
+          <mxGeometry height="70" width="70" x="40" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Проверка наличия заказанных товаров на складе">
+          <mxGeometry height="100" width="190" x="160" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="g1" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#fff2cc;" value="Товар есть?">
+          <mxGeometry height="80" width="90" x="405" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Проверка корректности заполненных данных пользователем">
+          <mxGeometry height="100" width="200" x="560" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Связаться с клиентом, уточнить адрес, способ и детали заказа">
+          <mxGeometry height="100" width="205" x="820" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" parent="1" style="shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;verticalAlign=top;outline=throwing;symbol=message;fillColor=#ffffff;strokeWidth=1.5;" value="Передача заказа в службу обработки">
+          <mxGeometry height="75" width="75" x="1090" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Уточнение точной даты поставки">
+          <mxGeometry height="80" width="200" x="560" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="rounded=1;dashed=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Связаться с поставщиком, запросить точные сроки отправки">
+          <mxGeometry height="80" width="200" x="560" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="t5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Подобрать альтернативные товары, имеющиеся в наличии">
+          <mxGeometry height="90" width="200" x="560" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="t6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Проверка корректности данных пользователя">
+          <mxGeometry height="80" width="200" x="560" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="t7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Связаться с клиентом по телефону и обсудить детали доставки">
+          <mxGeometry height="100" width="205" x="820" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="g2" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#fff2cc;" value="Клиент согласен на заказ?">
+          <mxGeometry height="85" width="100" x="1080" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" parent="1" style="shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;verticalAlign=top;outline=throwing;symbol=message;fillColor=#ffffff;strokeWidth=1.5;" value="Передача заказа в службу обработки">
+          <mxGeometry height="75" width="75" x="1270" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="t8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Предложить уведомление о поступлении товара в наличии">
+          <mxGeometry height="90" width="190" x="1260" y="845" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" value="Получение заказа от клиента">
+          <mxGeometry height="70" width="70" x="737.5" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Проверка наличия заказанных товаров на складе">
+          <mxGeometry height="100" width="190" x="857.5" y="767" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-3" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#fff2cc;" value="Товар есть?">
+          <mxGeometry height="80" width="90" x="1102.5" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Проверка корректности заполненных данных пользователем">
+          <mxGeometry height="100" width="200" x="1257.5" y="637" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Связаться с клиентом, уточнить адрес, способ и детали заказа">
+          <mxGeometry height="100" width="205" x="1517.5" y="637" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-6" parent="1" style="shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;verticalAlign=top;outline=throwing;symbol=message;fillColor=#ffffff;strokeWidth=1.5;" value="Передача заказа в службу обработки">
+          <mxGeometry height="75" width="75" x="1787.5" y="652" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Уточнение точной даты поставки">
+          <mxGeometry height="80" width="200" x="1257.5" y="862" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-8" parent="1" style="rounded=1;dashed=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Связаться с поставщиком, запросить точные сроки отправки">
+          <mxGeometry height="80" width="200" x="1257.5" y="987" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Подобрать альтернативные товары, имеющиеся в наличии">
+          <mxGeometry height="90" width="200" x="1257.5" y="1112" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Проверка корректности данных пользователя">
+          <mxGeometry height="80" width="200" x="1257.5" y="1247" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Связаться с клиентом по телефону и обсудить детали доставки">
+          <mxGeometry height="100" width="205" x="1517.5" y="1237" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-12" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#fff2cc;" value="Клиент согласен на заказ?">
+          <mxGeometry height="85" width="100" x="1777.5" y="1252" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-13" parent="1" style="shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;verticalAlign=top;outline=throwing;symbol=message;fillColor=#ffffff;strokeWidth=1.5;" value="Передача заказа в службу обработки">
+          <mxGeometry height="75" width="75" x="1967.5" y="1202" as="geometry" />
+        </mxCell>
+        <mxCell id="TBAzRKg_tbE40OPVukTn-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="Предложить уведомление о поступлении товара в наличии">
+          <mxGeometry height="90" width="190" x="1957.5" y="1367" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-1" parent="1" style="shape=mxgraph.bpmn.shape;perimeter=ellipsePerimeter;outline=standard;symbol=message;;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="65" width="65" x="613" y="384" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-2" parent="1" style="rounded=1;arcSize=20;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Проверка наличия заказанных товаров на складе" vertex="1">
+          <mxGeometry height="105" width="160" x="768" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-3" parent="1" style="rounded=1;arcSize=20;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Проверка корректности заполненных данных пользователем" vertex="1">
+          <mxGeometry height="105" width="160" x="1028" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-4" parent="1" style="rounded=1;arcSize=20;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Уточнение точной даты поставки" vertex="1">
+          <mxGeometry height="105" width="160" x="768" y="539" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-5" parent="1" style="rounded=1;arcSize=20;dashed=1;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Связаться с поставщиком, запросить точные сроки отправки" vertex="1">
+          <mxGeometry height="105" width="160" x="768" y="694" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-6" parent="1" style="rounded=1;arcSize=20;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Подобрать альтернативные варианты товаров, которые есть в наличии и можно предложить, как замену" vertex="1">
+          <mxGeometry height="130" width="200" x="748" y="849" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-7" parent="1" style="rounded=1;arcSize=20;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Проверка корректности заполненных данных пользователем" vertex="1">
+          <mxGeometry height="130" width="200" x="748" y="1054" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-8" parent="1" style="rounded=1;arcSize=20;strokeWidth=3;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Связаться с клиентом по телефону, обсудить сроки доставки. Если сроки не устроят, предложить альтернативные варианты" vertex="1">
+          <mxGeometry height="180" width="210" x="743" y="1254" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-9" parent="1" style="rounded=1;arcSize=20;strokeWidth=3;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Связаться с клиентом, уточнить адрес доставки и детали заказа" vertex="1">
+          <mxGeometry height="105" width="160" x="1028" y="539" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-11" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Клиент согласен на заказ" vertex="1">
+          <mxGeometry height="145" width="155" x="1078" y="1269" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-13" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontSize=14;strokeColor=#000000;fillColor=#ffffff;" value="Принести извинения, предложить получить уведомление при поступлении товара в наличие" vertex="1">
+          <mxGeometry height="130" width="260" x="1028" y="1499" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-16" edge="1" parent="1" source="FtutictWPj-2_plZ26yW-1" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" target="FtutictWPj-2_plZ26yW-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-17" edge="1" parent="1" source="FtutictWPj-2_plZ26yW-2" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" target="FtutictWPj-2_plZ26yW-3" value="Да">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-18" edge="1" parent="1" source="FtutictWPj-2_plZ26yW-2" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" target="FtutictWPj-2_plZ26yW-4" value="Нет">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-19" edge="1" parent="1" source="FtutictWPj-2_plZ26yW-4" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" target="FtutictWPj-2_plZ26yW-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-20" edge="1" parent="1" source="FtutictWPj-2_plZ26yW-5" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" target="FtutictWPj-2_plZ26yW-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-21" edge="1" parent="1" source="FtutictWPj-2_plZ26yW-6" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" target="FtutictWPj-2_plZ26yW-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-22" edge="1" parent="1" source="FtutictWPj-2_plZ26yW-7" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" target="FtutictWPj-2_plZ26yW-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-23" edge="1" parent="1" source="FtutictWPj-2_plZ26yW-3" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" target="FtutictWPj-2_plZ26yW-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-24" edge="1" parent="1" source="FtutictWPj-2_plZ26yW-9" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1108" y="719" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-25" edge="1" parent="1" source="FtutictWPj-2_plZ26yW-8" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" target="FtutictWPj-2_plZ26yW-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-26" edge="1" parent="1" source="FtutictWPj-2_plZ26yW-11" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="Да">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1368.0000000000005" y="1341.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-27" edge="1" parent="1" source="FtutictWPj-2_plZ26yW-11" style="html=1;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" target="FtutictWPj-2_plZ26yW-13" value="Нет">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-28" parent="1" style="shape=message;html=1;html=1;outlineConnect=0;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="75" width="128" x="1044" y="719" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-29" parent="1" style="shape=message;html=1;html=1;outlineConnect=0;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="75" width="128" x="1378" y="1306.5" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-31" parent="1" style="text;whiteSpace=wrap;fontSize=14;" value="передача заказа в службу снабжения" vertex="1">
+          <mxGeometry height="59" width="160" x="1198" y="727" as="geometry" />
+        </mxCell>
+        <mxCell id="FtutictWPj-2_plZ26yW-33" parent="1" style="text;whiteSpace=wrap;fontSize=14;" value="передача заказа в службу снабжения" vertex="1">
+          <mxGeometry height="59" width="160" x="1378" y="1400" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
